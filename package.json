@@ -19,7 +19,7 @@
     "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "eslint": "^10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "happy-dom": "^21.0.4",
     "obsidian": "^1.14.4",
     "typescript": "^6.0.3",
